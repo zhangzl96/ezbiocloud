@@ -4,7 +4,10 @@ A python script for uploading multiple 16S rRNA sequences to ezbiocloud.
 > ### 克隆仓库
 ```shell
 #### 克隆仓库到本地 ####
+## 原作者地址
 git clone https://github.com/1996xjm/ezbiocloud.git
+## 修改后本项目地址
+git clone https://github.com/zhangzl96/ezbiocloud.git
 
 #### 安装python依赖 ####
 # python版本最好3.7以上
