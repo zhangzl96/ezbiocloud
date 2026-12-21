@@ -1,5 +1,5 @@
 # ezbiocloud
-A python script for uploading multiple 16S rRNA sequences to ezbiocloud.
+A python script for uploading multiple 16S rRNA sequences to [EzBioCloud](https://www.ezbiocloud.net/).
 # 安装
 > ### 克隆仓库
 ```shell
